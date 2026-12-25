@@ -1,9 +1,11 @@
+<p>
 <picture>
   <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/piano-night-phone.svg">
   <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/piano-day-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/piano-night.svg">
   <img width="100%" src="assets/piano-day.svg" alt="A player piano. Its paper roll carries Bach’s Prelude in C, and the punched holes are my GitHub contributions over the last 35 weeks.">
 </picture>
+</p>
 
 I’m a grad student, and I write software on the side. I like things that actually get used.
 

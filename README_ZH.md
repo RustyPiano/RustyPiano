@@ -1,9 +1,11 @@
+<p>
 <picture>
   <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/piano-night-phone.svg">
   <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/piano-day-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/piano-night.svg">
   <img width="100%" src="assets/piano-day.svg" alt="一台自动钢琴。纸卷上印着巴赫《C 大调前奏曲》，打出来的孔是我最近 35 周的 GitHub 贡献。">
 </picture>
+</p>
 
 研究生在读，课余写软件，喜欢做真的有人用的东西。
 
